@@ -1,0 +1,6 @@
+.gif-container {
+  display: flex;
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;     /* Centraliza verticalmente (se o dock tiver altura) */
+  width: 100%;             /* Garante que o dock ocupe a largura toda */
+}
